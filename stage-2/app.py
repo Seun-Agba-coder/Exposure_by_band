@@ -69,6 +69,8 @@ def is_int(v):
 
 
 def _order_plain(s):
+    if VER_RE.fullmatch(s) is None:
+        raise ValueError(s)
     return tuple(int(x) for x in s.split("."))
 
 
