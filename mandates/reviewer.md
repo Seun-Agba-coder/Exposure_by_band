@@ -1,5 +1,6 @@
 Harness: muse
 Model: muse-ember-1.0
+Effort: high
 
 # reviewer
 
