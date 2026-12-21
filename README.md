@@ -1,11 +1,10 @@
 # Exposure track: a three-seat Muse factory
 
 Team: Builder_AI
-Track: exposure
+Track: Exposure
 Stages completed: 1, 2, 3 and 4
 
-Presentation: [FILL IN: link]
-Video: [FILL IN: link]
+Video: (https://youtu.be/7Y5EUMNOz4M)
 
 ## What this is
 
@@ -32,7 +31,14 @@ stage-4/         stage 3 carried forward and extended
 
 During the run, the harness reported `claimed stage: 4` on the shipped checks, with stage 4 passing 6 of 6 of its shipped checks. These are only a small sample of the judging tests.
 
-Isolated-mode result on a fresh clone: [FILL IN after running the commands below]
+Isolated-mode result on a fresh clone:
+report: /mnt/c/Users/LENOVO/Videos/hackatons/band-work/checks/exp-all-iso/stage-4/report.json
+  stage-1/: claims stage 1 on the shipped checks
+  stage-2/: claims stage 2 on the shipped checks
+  stage-3/: claims stage 3 on the shipped checks
+  stage-4/: claims stage 4 on the shipped checks
+summary: /mnt/c/Users/LENOVO/Videos/hackatons/band-work/checks/exp-all-iso/summary.json
+NOTE: this run only includes a portion of the full tests that are applied before judging; this is meant to provide directional feedback, and ultimately you may not pass the stage with the full set of tests.
 
 To check this repository, from a checkout of the kickoff repository:
 
